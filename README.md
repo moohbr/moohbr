@@ -1,22 +1,202 @@
-<h1 align="center">Hi 👋, I'm Matheus Araújo</h1>
-<h3 align="center">A Backend Developer and lover of learning.</h3>
+```text
+ __  __       _   _
+|  \/  | __ _| |_| |__   ___ _   _ ___
+| |\/| |/ _` | __| '_ \ / _ \ | | / __|
+| |  | | (_| | |_| | | |  __/ |_| \__ \
+|_|  |_|\__,_|\__|_| |_|\___|\__,_|___/
+```
 
-- 🔭 I’m currently working as Backend Developer
+<h3 align="center">BACKEND ENGINEER // SYSTEMS ENTHUSIAST</h3>
 
-- 🏫 I'm pursuing Bachelor of Infomartion Systems in [UNIFEI](https://unifei.edu.br/)
-
-- 🌱 I’m currently working with **GoLang** , **Python** and **JavaScript**
-
-- 📫 How to reach me **mun1t0@duck.com**
-
--  ʕ◔ϖ◔ʔ My Go Package [![Go Reference](https://pkg.go.dev/badge/github.com/moohbr/WebMonitor.svg)](https://pkg.go.dev/github.com/moohbr/WebMonitor)
-
--  🐦 My [Chrome Extension](https://github.com/moohbr/discover-less)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/matheus-araujo-3b120647/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/matheus-araujo-3b120647/" height="30" width="40" /></a>
+<p align="center">
+  <code>building systems</code> ·
+  <code>breaking limits</code> ·
+  <code>always learning</code>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="expressjs" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-ONLINE-00ff41?style=flat-square&labelColor=101010" />
+  <img src="https://img.shields.io/badge/FOCUS-BACKEND-00ff41?style=flat-square&labelColor=101010" />
+  <img src="https://img.shields.io/badge/LOCATION-IRELAND-ffaa00?style=flat-square&labelColor=101010" />
+</p>
+
+---
+
+### `root@matheus:~$ whoami`
+
+```bash
+$ whoami
+Matheus Araújo
+
+$ cat about.txt
+Backend Engineer with 3+ years of experience building
+APIs, microservices and distributed systems.
+
+Working across financial services, energy, healthcare
+and technology, with a focus on scalable backend
+architectures, cloud infrastructure and AI solutions.
+
+$ cat philosophy.txt
+Understand the problem.
+Design the solution.
+Automate the boring stuff.
+Keep learning.
+```
+
+### `root@matheus:~$ experience --current`
+
+**Backend Developer** @ 7COMm / Brasilprev  
+`APR 2026 — PRESENT`
+
+- Developing and maintaining financial applications for private pension systems.
+- Building backend APIs and services focused on scalability, security and reliability.
+- Automated testing and quality improvements.
+
+**Backend Developer** @ Wattio  
+`MAY 2025 — APR 2026`
+
+- Customized Odoo modules for energy-sector businesses.
+- Optimized complex PostgreSQL queries and reports.
+- Built microservices for marketing automation and platform integrations.
+
+**Backend Developer** @ MusicPRO  
+`AUG 2024 — APR 2025`
+
+- Built and maintained a digital music distribution platform serving 5,000+ artists.
+- Improved legacy queries, reducing execution time by up to 80%.
+- Developed administrative and financial backoffice features.
+
+**Fullstack Developer** @ Kukac  
+`JUL 2023 — AUG 2024`
+
+- Developed AI-powered applications for entrepreneurship assessment.
+- Built RAG systems for medical document retrieval.
+- Automated message classification and strategic data extraction.
+
+**Additional experience:** Asthon Tecnologia (Firmware & Backend, 2024) · Tauga (Backend Consulting, 2025).
+
+---
+
+### `root@matheus:~$ ls ./tech-stack`
+
+**LANGUAGES**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,go,typescript,javascript,c,cpp" />
+</p>
+
+**BACKEND & FRAMEWORKS**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=django,fastapi,nestjs,flask,nodejs" />
+</p>
+
+**DATABASES & SEARCH**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql" />
+</p>
+
+**CLOUD & INFRASTRUCTURE**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,linux,nginx,jenkins,bash" />
+</p>
+
+**TOOLS & WORKFLOW**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode" />
+</p>
+
+```yaml
+architecture:
+  - REST APIs
+  - Microservices
+  - Event-Driven Architecture
+
+cloud:
+  - AWS Lambda
+  - SQS
+  - API Gateway
+  - DynamoDB
+
+artificial_intelligence:
+  - RAG
+  - AI Agents
+  - Vector Search
+  - Embeddings
+
+testing:
+  - Pytest
+  - Unit Testing
+  - Integration Testing
+```
+
+---
+
+### `root@matheus:~$ ls ./projects`
+
+**[Kaneo](https://github.com/usekaneo/kaneo)**
+
+Open-source project management platform.
+
+- Backend and frontend contributions.
+- Task deletion and Telegram integration.
+- TypeScript, React, Hono, Drizzle ORM.
+
+**[WebMonitor](https://github.com/moohbr/WebMonitor)**
+
+Go package.
+
+- [Documentation / Go Reference](https://pkg.go.dev/github.com/moohbr/WebMonitor)
+
+**[Discover Less](https://github.com/moohbr/discover-less)**
+
+Chrome extension.
+
+---
+
+### `root@matheus:~$ cat ./education.txt`
+
+**UNIFEI — Federal University of Itajubá**
+
+Bachelor's Degree in Information Systems  
+`2021 — 2025`
+
+Research: Consent strategies for information processing in IoMT (Internet of Medical Things) environments.
+
+---
+
+### `root@matheus:~$ ./contact.sh`
+
+```bash
+#!/bin/bash
+
+NAME="Matheus Araújo"
+EMAIL="matheus.araujo@tuta.io"
+GITHUB="https://github.com/moohbr"
+LINKEDIN="https://linkedin.com/in/matheushsaraujo"
+
+echo "Let's build something interesting."
+```
+
+<p align="center">
+  <a href="mailto:matheus.araujo@tuta.io">
+    <img src="https://img.shields.io/badge/EMAIL-00ff41?style=for-the-badge&logo=protonmail&logoColor=black&labelColor=101010" />
+  </a>
+  <a href="https://linkedin.com/in/matheushsaraujo">
+    <img src="https://img.shields.io/badge/LINKEDIN-00ff41?style=for-the-badge&logo=linkedin&logoColor=black&labelColor=101010" />
+  </a>
+  <a href="https://github.com/moohbr">
+    <img src="https://img.shields.io/badge/GITHUB-00ff41?style=for-the-badge&logo=github&logoColor=black&labelColor=101010" />
+  </a>
+</p>
+
+<p align="center">
+  <code>[ EOF ]</code>
+</p>
+
+<p align="center">
+  <sub>Made with curiosity, coffee and a terminal.</sub>
+</p>
