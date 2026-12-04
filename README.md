@@ -168,11 +168,3 @@ echo "Let's build something interesting."
     <img src="https://img.shields.io/badge/GITHUB-00ff41?style=for-the-badge&logo=github&logoColor=black&labelColor=101010" />
   </a>
 </p>
-
-<p align="center">
-  <code>[ EOF ]</code>
-</p>
-
-<p align="center">
-  <sub>Made with curiosity, coffee and a terminal.</sub>
-</p>
