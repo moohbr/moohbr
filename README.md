@@ -1,19 +1,3 @@
-<h3 align="center">BACKEND ENGINEER // SYSTEMS ENTHUSIAST</h3>
-
-<p align="center">
-  <code>building systems</code> ·
-  <code>breaking limits</code> ·
-  <code>always learning</code>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/STATUS-ONLINE-00ff41?style=flat-square&labelColor=101010" />
-  <img src="https://img.shields.io/badge/FOCUS-BACKEND-00ff41?style=flat-square&labelColor=101010" />
-  <img src="https://img.shields.io/badge/LOCATION-IRELAND-ffaa00?style=flat-square&labelColor=101010" />
-</p>
-
----
-
 ### `root@matheus:~$ whoami`
 
 ```bash
